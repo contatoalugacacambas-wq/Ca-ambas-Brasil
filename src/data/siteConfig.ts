@@ -83,7 +83,7 @@ export const COMPANY_INFO = {
   cnpj: '60.133.180/0001-01',
   domain: 'https://cacambasbrasilentulho.com/',
   email: 'contato.alugacacambas@gmail.com',
-  phoneRaw: '553190184724',
+  phoneRaw: '5531998223671',
 } as const;
 
 export function buildWhatsAppUrl(message: string): string {
